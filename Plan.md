@@ -7,6 +7,7 @@
 - [ ] add lambda compatible config (research what we use)
 
 ## Phase 1
+- [ ] get mapping of bucket organization for release artifacts
 - [ ] deploy with just reporting of what would be checked
 - [ ] work out deploy details
 
