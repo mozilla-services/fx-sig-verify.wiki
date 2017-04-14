@@ -1,1 +1,3 @@
-Welcome to the ff-sig-verify wiki!
+What's here:
+- [[Plan]] -- first cut - not approved
+- [[Open Issues]] -- 
