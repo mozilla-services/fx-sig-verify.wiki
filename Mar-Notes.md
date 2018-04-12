@@ -1,5 +1,8 @@
 # MAR Signing
 
+## MAR File location
+
+Example https://archive.mozilla.org/pub/firefox/releases/59.0.2/update/win64/en-US/firefox-59.0.2.complete.mar
 ## Existing tooling
 - various per-platform binaries in tree (but not using)
 - mozilla/build-mar <= choosen tool - Python 2.7 & 3
