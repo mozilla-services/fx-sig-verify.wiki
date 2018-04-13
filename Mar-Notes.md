@@ -12,7 +12,9 @@ Example https://archive.mozilla.org/pub/firefox/releases/59.0.2/update/win64/en-
 
 ### build-mar usage
 - need production public certs (see below)
-  
+- need to extract public key from cert: ``openssl x509 -pubkey -noout -inform der -in {cert}.der >{cert}.key``
+- cli operation: ``mar -k {cert}.key -v {file}.mar`` with returncode of 0 or 1 (which may include traceback)
+- **TO DO:** library operation next to be investigated.
 ## Code extracts
 From [moz.build](/mozilla/gecko-dev/blob/master/toolkit/mozapps/update/updater/moz.build#L47-L57) which key is used:
 ### Valid Signature Selection
